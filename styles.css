@@ -1652,33 +1652,34 @@ body {
 
 /* 사이트 소개 + 봄맞이 정원 래퍼 */
 .header-intro-wrap {
-  flex: 0 1 280px;
-  min-width: 230px;
-  max-width: 420px;
-  display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: 6px;
-  margin: 0 0.5rem;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 6px 8px 6px 6px;
+  margin-bottom: -0.75rem; /* main-content gap(2rem)을 줄여 검색줄과 붙여 보이게 */
+  border-radius: 16px;
+  background: linear-gradient(90deg, rgba(232, 245, 233, 0.9), rgba(241, 248, 233, 0.6));
+  border: 1px solid #c8e6c9;
 }
 
 .site-intro {
-  font-size: 0.82rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  min-width: 0;
+  font-size: 0.85rem;
   font-weight: 700;
   color: #2e7d32;
-  text-align: center;
-  line-height: 1.45;
-  white-space: normal;
+  line-height: 1.4;
   margin: 0;
   letter-spacing: -0.01em;
 }
 
 .site-intro-sub {
-  display: block;
   font-weight: 500;
   color: #558b2f;
-  font-size: 0.74rem;
-  margin: 3px 0 0;
+  font-size: 0.78rem;
 }
 
 /* 클릭 가능한 인트로 (제작 의도 열기) */
@@ -1698,7 +1699,6 @@ body {
 }
 .site-intro-more {
   display: inline-block;
-  margin-top: 5px;
   font-size: 0.68rem;
   font-weight: 600;
   color: #ffffff;
@@ -1737,15 +1737,20 @@ body {
   color: #81c784;
 }
 
+[data-theme="dark"] .header-intro-wrap {
+  background: linear-gradient(90deg, rgba(27, 56, 30, 0.55), rgba(17, 34, 19, 0.35));
+  border-color: #2e5c32;
+}
+
 [data-theme="dark"] .site-intro-sub {
   color: #66bb6a;
 }
 
 /* 봄맞이 미니 정원 (고양이와 잔디밭) 스타일 */
 .header-garden {
-  width: 100%;
-  max-width: 450px;
-  height: 42px;
+  flex: 0 0 200px;
+  width: 200px;
+  height: 32px;
   background: linear-gradient(to bottom, #e8f5e9, #c8e6c9);
   border: 1.5px solid #a5d6a7;
   border-radius: 20px;
@@ -2131,3 +2136,9 @@ select:focus-visible {
 .info-notice-text { flex: 1 1 260px; }
 .info-notice-updated { flex: 0 0 auto; white-space: nowrap; color: var(--color-text-light, #94a3b8); }
 .info-notice b { color: var(--color-primary, #3b82f6); font-weight: 700; }
+
+/* 좁은 PC 화면: 소개 띠의 보조 문구는 숨겨 한 줄 유지 */
+@media (max-width: 1180px) {
+  .site-intro-sub { display: none; }
+  .header-garden { flex-basis: 150px; width: 150px; }
+}
