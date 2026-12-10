@@ -1665,9 +1665,11 @@ body {
 .site-intro {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 4px 10px;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  gap: 10px;
   min-width: 0;
+  flex: 1 1 auto;
   font-size: 0.85rem;
   font-weight: 700;
   color: #2e7d32;
@@ -1680,6 +1682,10 @@ body {
   font-weight: 500;
   color: #558b2f;
   font-size: 0.78rem;
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* 클릭 가능한 인트로 (제작 의도 열기) */
@@ -1699,6 +1705,7 @@ body {
 }
 .site-intro-more {
   display: inline-block;
+  flex-shrink: 0;
   font-size: 0.68rem;
   font-weight: 600;
   color: #ffffff;
