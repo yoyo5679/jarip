@@ -1,6 +1,6 @@
 // 자립준비청년 지원 정책 데이터베이스 (자립정보ON 크롤링 데이터 + 상시 제도 데이터 + 서울자립지원전담기관 + 부산자립지원전담기관)
 // 마지막 크롤링 일시: 2026-12-11
-window.initialDataVersion = "v2026.12.11_v158";
+window.initialDataVersion = "v2026.12.11_v159";
 window.lastUpdated = "2026-12-11"; // 마지막 크롤링 반영 일자 (crawler.js가 자동 갱신)
 window.initialPolicies = [
   {
@@ -602,6 +602,21 @@ window.initialPolicies = [
     "status": "모집중",
     "source": "자립정보ON",
     "id": 1328
+  },
+  {
+    "title": "[자립정보ON] 키움증권 ' 1:1 무료 법률 상담, 진로상담 '",
+    "category": "job",
+    "type": "공공·지자체",
+    "provider": "초록우산 어린이재단 사회공헌협력본부",
+    "region": "전국",
+    "target": "자립준비청년 대상",
+    "content": "살면서 갑자기 변호사 상담이 필요하거나 진로 고민으로 머리가 복잡해진 적 없나요? 🤔 키움증권이랑 초록우산이 전국의 자립준비청년들을 위해 1:1 맞춤 무료 상담을 열어준대요! 12월 4일부터 13일까지 신청 가능하니까 고민은 그만하고 이번 기회에 싹 다 털어버리자구요 ⚖️✨ 자세한 내용은 원문 링크를 꼭 확인해봐요! 😊",
+    "tip": "제출 서류 및 자격 요건이 변동될 수 있으므로, 신청 전에 상세 페이지를 꼭 확인해 주세요.",
+    "link": "https://jaripon.ncrc.or.kr/home/kor/support/projectMng/edit.do?idx=2270&menuPos=1",
+    "date": "2026-12-04 ~ 2026-12-13",
+    "status": "모집중",
+    "source": "자립정보ON",
+    "id": 1329
   },
   {
     "id": 505,
