@@ -1,6 +1,6 @@
 // 자립준비청년 지원 정책 데이터베이스 (자립정보ON 크롤링 데이터 + 상시 제도 데이터 + 서울자립지원전담기관 + 부산자립지원전담기관)
 // 마지막 크롤링 일시: 2026-12-14
-window.initialDataVersion = "v2026.12.14_v160";
+window.initialDataVersion = "v2026.12.14_v161";
 window.lastUpdated = "2026-12-14"; // 마지막 크롤링 반영 일자 (crawler.js가 자동 갱신)
 window.initialPolicies = [
   {
@@ -992,6 +992,21 @@ window.initialPolicies = [
     "status": "모집중",
     "source": "부산광역시자립지원전담기관",
     "id": 1119
+  },
+  {
+    "title": "[부산자립지원전담기관] HF꿈둥지10 참여자 모집",
+    "category": "life",
+    "type": "공공·지자체",
+    "provider": "부산광역시보호아동자립지원센터",
+    "region": "부산",
+    "target": "부산 거주 보호연장아동 및 자립준비청년",
+    "content": "부산광역시보호아동자립지원센터에서 우리 자립준비청년들을 위해 준비한 [HF꿈둥지10 참여자 모집] 소식이에요! 🌸 자세한 자격 조건이나 신청 방법은 우측 하단의 '원문 바로가기' 링크를 꾹~ 눌러서 꼼꼼히 확인해봐요! 😉",
+    "tip": "제출 서류 및 자격 요건이 변동될 수 있으므로, 신청 전에 기관 상세 안내 페이지를 꼭 확인해 주세요.",
+    "link": "https://www.busanjarip.or.kr/edu/sub5_2.php?zipEncode=9G2yYfwztb3B0zspKXwzPzwELTMj9uwBH5wELTMjX0tzNfgC39MBMmJm20tB150BM5wAMetpSfMvWLME",
+    "date": "2026-12-14 ~ 2026-12-27",
+    "status": "모집중",
+    "source": "부산광역시자립지원전담기관",
+    "id": 1330
   },
   {
     "title": "[전라북도자립지원전담기관] 정보 자료 전북특별자치도 자립시기별 자립지원체계 흐름도 안내",
