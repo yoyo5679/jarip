@@ -1,6 +1,6 @@
 // 자립준비청년 지원 정책 데이터베이스 (자립정보ON 크롤링 데이터 + 상시 제도 데이터 + 서울자립지원전담기관 + 부산자립지원전담기관)
 // 마지막 크롤링 일시: 2026-12-29
-window.initialDataVersion = "v2026.12.29_v165";
+window.initialDataVersion = "v2026.12.29_v166";
 window.lastUpdated = "2026-12-29"; // 마지막 크롤링 반영 일자 (crawler.js가 자동 갱신)
 window.initialPolicies = [
   {
@@ -574,6 +574,66 @@ window.initialPolicies = [
     "id": 1353
   },
   {
+    "title": "[자립정보ON] 대학·대학원 고등교육 통합지원사업 '드림플러스'",
+    "category": "education",
+    "type": "공공·지자체",
+    "provider": "홀트아동복지회",
+    "region": "전국",
+    "target": "자립준비청년 대상",
+    "content": "대학 생활 갓생 살고 싶은 사람? 🙋‍♂️ 홀트아동복지회에서 전국 자립준비청년들을 위해 학비 걱정 덜어줄 '드림플러스' 지원사업을 준비했대! 🎓✨ 2027년 1월 1일부터 1월 20일까지 딱 기간 맞춰서 신청해야 하니까 알람 설정은 필수야. 자세한 내용은 원문 링크를 꼭 확인해봐요! 😊",
+    "tip": "제출 서류 및 자격 요건이 변동될 수 있으므로, 신청 전에 상세 페이지를 꼭 확인해 주세요.",
+    "link": "https://jaripon.ncrc.or.kr/home/kor/support/projectMng/edit.do?idx=2298&menuPos=1",
+    "date": "2027-01-01 ~ 2027-01-20",
+    "status": "모집예정",
+    "source": "자립정보ON",
+    "id": 1359
+  },
+  {
+    "title": "[서울성모병원] 2026년 취약청년 흉터치료 지원사업",
+    "category": "life",
+    "type": "공공·지자체",
+    "provider": "가톨릭대학교 서울성모병원",
+    "region": "전국",
+    "target": "자립준비청년 대상",
+    "content": "거울 볼 때마다 신경 쓰이는 흉터, 이제 마음까지 쏠리지 말고 서울성모병원에서 말끔하게 지워버리자! ✨ 전국에 있는 자립준비청년이라면 누구나 상시로 신청할 수 있으니까 비용 걱정은 잠시 내려놔도 좋아. 🏥 자세한 내용은 원문 링크를 꼭 확인해봐요! 😊",
+    "tip": "제출 서류 및 자격 요건이 변동될 수 있으므로, 신청 전에 상세 페이지를 꼭 확인해 주세요.",
+    "link": "https://jaripon.ncrc.or.kr/home/kor/support/projectMng/edit.do?idx=2297&menuPos=1",
+    "date": "상시 모집",
+    "status": "모집중",
+    "source": "자립정보ON",
+    "id": 1360
+  },
+  {
+    "title": "[서울성모병원] 2026년 취약청년 치과진료 지원사업",
+    "category": "life",
+    "type": "공공·지자체",
+    "provider": "가톨릭대학교 서울성모병원",
+    "region": "전국",
+    "target": "자립준비청년 대상",
+    "content": "웃을 때마다 눈치 보였던 치과 진료비, 이제 서울성모병원이 든든하게 챙겨줄 테니까 걱정 마세요! 🦷 전국에 있는 자립준비청년이라면 누구나 상시로 신청할 수 있으니, 아프면 참지 말고 지금 바로 지원해 보자구요. ✨ 자세한 내용은 원문 링크를 꼭 확인해봐요! 😊",
+    "tip": "제출 서류 및 자격 요건이 변동될 수 있으므로, 신청 전에 상세 페이지를 꼭 확인해 주세요.",
+    "link": "https://jaripon.ncrc.or.kr/home/kor/support/projectMng/edit.do?idx=2296&menuPos=1",
+    "date": "상시 모집",
+    "status": "모집중",
+    "source": "자립정보ON",
+    "id": 1361
+  },
+  {
+    "title": "[서울성모병원] 2026년 취약청년 암 치료비 지원사업",
+    "category": "life",
+    "type": "공공·지자체",
+    "provider": "가톨릭대학교 서울성모병원",
+    "region": "전국",
+    "target": "자립준비청년 대상",
+    "content": "갑작스러운 암 진단에 병원비 걱정부터 앞섰다면 주목! 🏥 가톨릭대학교 서울성모병원에서 전국 자립준비청년들을 위해 치료비를 든든하게 지원해 준다고 해. ✨ 경제적인 부담은 잠시려두고 치료에만 집중할 수 있는 절호의 찬스니까, 지금 바로 신청해 보자! 자세한 내용은 원문 링크를 꼭 확인해봐요! 😊",
+    "tip": "제출 서류 및 자격 요건이 변동될 수 있으므로, 신청 전에 상세 페이지를 꼭 확인해 주세요.",
+    "link": "https://jaripon.ncrc.or.kr/home/kor/support/projectMng/edit.do?idx=2295&menuPos=1",
+    "date": "상시 모집",
+    "status": "모집중",
+    "source": "자립정보ON",
+    "id": 1362
+  },
+  {
     "id": 505,
     "title": "[서울자립지원전담기관] 자립준비청년 법률상담(매월 진행)",
     "category": "life",
@@ -844,21 +904,6 @@ window.initialPolicies = [
     "id": 1253
   },
   {
-    "title": "[서울광역청년센터] 2026 CJ제일제당 나눔냉장고 캠페인 참여 안내(12월)",
-    "category": "life",
-    "type": "공공·지자체",
-    "provider": "서울광역청년센터",
-    "region": "서울",
-    "target": "자립준비청년 (서울 거주 청년 우선)",
-    "content": "냉장고 텅 비어서 슬픈 사람 손?✋ 서울광역청년센터에서 든든한 밥 한 끼부터 간식까지 싹 채워주는 '2026 CJ제일제당 나눔냉장고 캠페인'을 상시 모집 중이야! 🤤 서울에 살고 있다면 지금 바로 신청해서 맛있는 행복 든든하게 챙겨가자고. 🛒 자세한 내용은 원문 링크를 꼭 확인해봐요! 😊",
-    "tip": "신청 전 공식 페이지에서 대상 자격·제출 서류를 반드시 확인하세요.",
-    "link": "https://www.smyc.kr/program/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176822173&t=board",
-    "date": "상시 모집",
-    "status": "모집중",
-    "source": "서울광역청년센터",
-    "id": 1358
-  },
-  {
     "title": "[KBS강태원복지재단] 2027년 상반기 <자립준비청년 식재료 지원 사업>",
     "category": "life",
     "type": "공공·지자체",
@@ -1022,6 +1067,21 @@ window.initialPolicies = [
     "status": "모집중",
     "source": "서울자립지원전담기관",
     "id": 1357
+  },
+  {
+    "title": "[서울광역청년센터] 2026 CJ제일제당 나눔냉장고 캠페인 참여 안내(12월)",
+    "category": "life",
+    "type": "공공·지자체",
+    "provider": "서울광역청년센터",
+    "region": "서울",
+    "target": "자립준비청년 (서울 거주 청년 우선)",
+    "content": "냉장고 텅 비어서 슬픈 사람 손?✋ 서울광역청년센터에서 든든한 밥 한 끼부터 간식까지 싹 채워주는 '2026 CJ제일제당 나눔냉장고 캠페인'을 상시 모집 중이야! 🤤 서울에 살고 있다면 지금 바로 신청해서 맛있는 행복 든든하게 챙겨가자고. 🛒 자세한 내용은 원문 링크를 꼭 확인해봐요! 😊",
+    "tip": "신청 전 공식 페이지에서 대상 자격·제출 서류를 반드시 확인하세요.",
+    "link": "https://www.smyc.kr/program/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176822173&t=board",
+    "date": "상시 모집",
+    "status": "모집중",
+    "source": "서울광역청년센터",
+    "id": 1358
   },
   {
     "id": 602,
